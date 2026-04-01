@@ -1,0 +1,153 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background: #0f172a;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    text-align: center;
+    padding: 2rem;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Title */
+.title {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.button {
+    background: #1e293b;
+    border: none;
+    padding: 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button img {
+    width: 60px;
+}
+
+.button:hover {
+    transform: scale(1.1);
+    background: #334155;
+}
+
+/* Result */
+.result {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    min-height: 40px;
+}
+
+/* Colors */
+.win {
+    color: gold;
+}
+
+.lose {
+    color: #ef4444;
+}
+
+.tie {
+    color: #22c55e;
+}
+
+/* Animation */
+.animate {
+    animation: float 0.5s ease;
+}
+
+@keyframes float {
+    0% { transform: translateY(10px); opacity: 0; }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Moves */
+.moves {
+    margin: 1rem 0;
+    font-size: 1.2rem;
+    min-height: 50px;
+}
+
+.moves img {
+    width: 40px;
+    vertical-align: middle;
+}
+
+/* VS */
+.vs {
+    margin: 0 10px;
+    font-size: 1.5rem;
+    color: #38bdf8;
+}
+
+/* Score */
+.score {
+    border: 2px solid #334155;
+    padding: 1rem;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+/* Reset Button */
+.reset-btn {
+    background: lightgray;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.reset-btn:hover {
+    background: #a3a3a3;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .button img {
+        width: 45px;
+    }
+
+    .result {
+        font-size: 1.5rem;
+    }
+
+    .moves {
+        font-size: 1rem;
+    }
+
+    .vs {
+        display: block;
+        margin: 10px 0;
+    }
+}
